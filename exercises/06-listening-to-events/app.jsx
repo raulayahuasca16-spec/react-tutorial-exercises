@@ -1,3 +1,4 @@
+import PropTypes from "prop-types";
 import React from "react";
 import ReactDOM from "react-dom";
 
@@ -6,7 +7,7 @@ const clickHandler = e => {
 };
 
 const Alert = () => {
-	return <button className="btn btn-success btn-lg">Click Me</button>;
+	return <button onClick={clickHandler} className="btn btn-success btn-lg">Click Me</button>;
 };
 
 // You don't have to edit anything below
